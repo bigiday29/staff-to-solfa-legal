@@ -1,7 +1,7 @@
 # Staff to Solfa: Choir Studio – legal pages
 
 The privacy policy and terms of use of Staff to Solfa: Choir Studio, published by Yaabi Digital
-(yaabidigital.com, info@yaabidigital.com), in English and French.
+(xxixcreative@gmail.com), in English and French.
 
 - https://bigiday29.github.io/staff-to-solfa-legal/privacy.html
 - https://bigiday29.github.io/staff-to-solfa-legal/confidentialite.html
